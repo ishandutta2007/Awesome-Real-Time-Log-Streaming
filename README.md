@@ -8,7 +8,7 @@
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Real-Time-Log-Streaming?style=social)](https://github.com/ishandutta2007/Awesome-Real-Time-Log-Streaming/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Real-Time-Log-Streaming?style=social)](https://github.com/ishandutta2007/Awesome-Real-Time-Log-Streaming/stargazers)
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 **Curated List of SaaS Products & Open-Source GitHub Projects** 📋
@@ -44,7 +44,7 @@ The **real-time log streaming & observability market** is estimated at **$3.2B (
 
 ## Open-Source GitHub Projects 💻
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Vector](https://github.com/vectordotdev/vector)** [![GitHub Repo stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers) | ~16.8k | Rust-based high-performance observability pipeline (MPL 2.0). ~30 MB RSS with high throughput, ~50 sources, ~80 sinks, and **VRL (Vector Remap Language)** for strict-typed transformations. VRL enables field sanitization (e.g., masking passwords/tokens) before data reaches storage. **Best for**: teams needing programmable transforms, sanitization, or high-throughput routing between multiple backends. |
 | **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers) | ~16.5k | Label-indexed log aggregation system (AGPL-3.0). Indexes only metadata labels rather than full text, reducing storage costs and enabling affordable retention on object storage. **Trade-off**: fast filtering limited to promoted labels; full content scanned at query time. **Best for**: cost-sensitive log retention when you already use Grafana. |
@@ -61,7 +61,7 @@ The **real-time log streaming & observability market** is estimated at **$3.2B (
 | **[Promtail](https://github.com/grafana/promtail)** [![GitHub Repo stars](https://img.shields.io/github/stars/grafana/promtail?style=social&color=white)](https://github.com/grafana/promtail/stargazers) | ~2.2k | Single-purpose log shipper for Loki (AGPL 3.0 after 2024 relicense). Being superseded by Grafana Alloy. **Best for**: existing Loki deployments not yet migrated to Alloy. |
 | **[Hydrolix](https://github.com/hydrolix/hydrolix-cluster)** [![GitHub Repo stars](https://img.shields.io/github/stars/hydrolix/hydrolix-cluster?style=social&color=white)](https://github.com/hydrolix/hydrolix-cluster/stargazers) | ~1.1k | Streaming data platform for logs/events (Apache 2.0). Columnar storage on S3, SQL, auto-scaling, decoupled compute/storage. **Best for**: petabyte-scale log retention with fast SQL queries. |
 
-> **Sorting:** Descending by GitHub stars (SigNoz → Vector → Loki → Logstash → Fluentd → OpenObserve → Wazuh → Quickwit → Graylog → Fluent Bit → Parseable → Grafana Alloy → Promtail → Hydrolix).
+> **Sorting:** Descending by GitHub_Stars (SigNoz → Vector → Loki → Logstash → Fluentd → OpenObserve → Wazuh → Quickwit → Graylog → Fluent Bit → Parseable → Grafana Alloy → Promtail → Hydrolix).
 
 ### Additional Strong Open-Source Options 📦
 
