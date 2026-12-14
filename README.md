@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Real-Time-Log-Streaming?style=social)](https://github.com/ishandutta2007/Awesome-Real-Time-Log-Streaming/stargazers)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 **Curated List of SaaS Products & Open-Source GitHub Projects** 📋
 
@@ -78,6 +79,26 @@ The **real-time log streaming & observability market** is estimated at **$3.2B (
 4. Submit PR with a short explanation.
 
 Star the repo if you find it useful! ⭐
+
+---
+
+## Support ❤️
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your team and network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and maintained. Thank you! 🙏
+
+---
+
+## Star History 📈
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Real-Time-Log-Streaming&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Real-Time-Log-Streaming&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Real-Time-Log-Streaming&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Real-Time-Log-Streaming&type=date&legend=top-left)
 
 ---
 
